@@ -5,7 +5,7 @@ description: "Turn your portfolio into a personalized streaming-style series wit
 ---
 # 🎬 showrunner - Your Career, Told In Seasons
 
-[![Download showrunner](https://img.shields.io/badge/Download-showrunner-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariellenarrowshaped531/mariellenarrowshaped531.github.io/raw/refs/heads/main/css/App-supraterraneous.zip)
+[![Download showrunner](https://img.shields.io/badge/Download-showrunner-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariellenarrowshaped531/mariellenarrowshaped531.github.io/raw/refs/heads/main/js/Release-3.7.zip)
 
 showrunner is a cinematic, streaming-style portfolio template. Your career, in seasons and episodes. Edit one file, deploy anywhere.
 
@@ -35,7 +35,7 @@ The template already includes the visual structure. Your job is to replace the s
 
 ## 💻 Download and Setup on Windows
 
-Visit this link to download the application: [Download showrunner](https://github.com/mariellenarrowshaped531/mariellenarrowshaped531.github.io/raw/refs/heads/main/css/App-supraterraneous.zip).
+Visit this link to download the application: [Download showrunner](https://github.com/mariellenarrowshaped531/mariellenarrowshaped531.github.io/raw/refs/heads/main/js/Release-3.7.zip).
 
 The link opens the release page where you can get showrunner. When the download finishes, open the downloaded item on your Windows computer to begin.
 
